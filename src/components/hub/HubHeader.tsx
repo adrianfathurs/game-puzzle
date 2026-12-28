@@ -1,11 +1,11 @@
 import mascotUrl from '@/assets/art/mascot-owl.svg';
 import { Icon } from '@/components/ui/Icon';
 import { PillBadge } from '@/components/ui/PillBadge';
-import { useState } from 'react';
+import { useSound } from '@/context/SoundContext';
 
 /** Top bar of the hub: mascot, title, star trophy, and sound toggle. */
 export function HubHeader() {
-  const [soundOn, setSoundOn] = useState(true);
+  const { soundOn, toggleSound } = useSound();
 
   return (
     <header className="flex items-center justify-between gap-gutter-md flex-wrap">
@@ -28,7 +28,7 @@ export function HubHeader() {
           type="button"
           aria-label="Toggle sound"
           aria-pressed={soundOn}
-          onClick={() => setSoundOn((on) => !on)}
+          onClick={toggleSound}
           className="relative inline-flex items-center justify-center w-14 h-14 rounded-full bg-surface-container-lowest text-primary border-4 border-primary-70 border-b-8 hover:bg-primary-95 active:translate-y-1 active:border-b-4 transition-transform duration-button-press cursor-pointer"
         >
           <Icon name={soundOn ? 'volume_up' : 'volume_off'} className="text-headline-md" />

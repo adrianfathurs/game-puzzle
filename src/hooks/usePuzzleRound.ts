@@ -3,6 +3,7 @@ import { usePuzzleGame } from './usePuzzleGame';
 import { useCountdown } from './useCountdown';
 import { computePuzzleStars, computeTimeBonus } from '@/lib/scoring';
 import { useGameSession } from '@/context/GameSessionContext';
+import { audio } from '@/audio/audioController';
 import { useNavigate } from 'react-router-dom';
 import type { PuzzleSettings } from '@/types/game';
 
@@ -16,6 +17,12 @@ export function usePuzzleRound(settings: PuzzleSettings) {
   const navigate = useNavigate();
   const [isPeeking, setIsPeeking] = useState(false);
   const totalSeconds = settings.timerMinutes * 60;
+
+  // Cheer for every swap; a brighter blip when a piece snaps into place.
+  useEffect(() => {
+    if (game.encouragement === 'snap') audio.snap();
+    else if (game.encouragement === 'swap') audio.correct();
+  }, [game.encouragement]);
 
   const finish = useCallback(
     (solved: boolean, secondsRemaining: number) => {

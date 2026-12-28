@@ -1,5 +1,6 @@
 import { HashRouter, Route, Routes } from 'react-router-dom';
 import { GameSessionProvider } from '@/context/GameSessionContext';
+import { SoundProvider } from '@/context/SoundContext';
 import { MainHubPage } from '@/pages/MainHubPage';
 import { PuzzleSetupPage } from '@/pages/PuzzleSetupPage';
 import { PuzzleGamePage } from '@/pages/PuzzleGamePage';
@@ -9,7 +10,8 @@ import { ResultsPage } from '@/pages/ResultsPage';
 /** App shell: session provider + routes (hash router for GitHub Pages). */
 export default function App() {
   return (
-    <GameSessionProvider>
+    <SoundProvider>
+      <GameSessionProvider>
       <HashRouter>
         <Routes>
           <Route path="/" element={<MainHubPage />} />
@@ -20,6 +22,7 @@ export default function App() {
           <Route path="*" element={<MainHubPage />} />
         </Routes>
       </HashRouter>
-    </GameSessionProvider>
+      </GameSessionProvider>
+    </SoundProvider>
   );
 }

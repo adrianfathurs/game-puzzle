@@ -4,6 +4,7 @@ import { useCountdown } from './useCountdown';
 import { QUIZ_FACTS, QUIZ_TOTAL_SECONDS } from '@/data/quizFacts';
 import { computeQuizStars } from '@/lib/scoring';
 import { useGameSession } from '@/context/GameSessionContext';
+import { audio } from '@/audio/audioController';
 import { useNavigate } from 'react-router-dom';
 
 /**
@@ -33,6 +34,13 @@ export function useQuizRound() {
   const { secondsRemaining } = useCountdown(QUIZ_TOTAL_SECONDS, () =>
     finish(quiz.score, quiz.correctCount, quiz.streak),
   );
+
+  // Sound cue right after each answer.
+  useEffect(() => {
+    if (!quiz.outcome) return;
+    if (quiz.outcome.wasCorrect) audio.correct();
+    else audio.wrong();
+  }, [quiz.outcome]);
 
   // Show feedback ~1.1s, then advance (or finish on the last fact).
   // Outcome is the only dependency: score/streak were updated in the same
