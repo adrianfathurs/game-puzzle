@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Friendly checkmark and X characters">
+  <rect width="400" height="240" rx="24" fill="#BFFFD9"/>
+  <!-- Check character -->
+  <circle cx="140" cy="110" r="70" fill="#008557"/>
+  <circle cx="118" cy="96" r="10" fill="#F6FFF6"/>
+  <circle cx="162" cy="96" r="10" fill="#F6FFF6"/>
+  <circle cx="121" cy="99" r="5" fill="#005234"/>
+  <circle cx="165" cy="99" r="5" fill="#005234"/>
+  <path d="M120 128c10 12 30 12 40 0-4 20-36 20-40 0z" fill="#F6FFF6"/>
+  <path d="M96 108l30 28 56-56" fill="none" stroke="#BFFFD9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <!-- X character -->
+  <circle cx="290" cy="140" r="60" fill="#FE6A77"/>
+  <circle cx="272" cy="128" r="9" fill="#FFEDEC"/>
+  <circle cx="308" cy="128" r="9" fill="#FFEDEC"/>
+  <circle cx="274" cy="131" r="4.5" fill="#6C001A"/>
+  <circle cx="310" cy="131" r="4.5" fill="#6C001A"/>
+  <path d="M280 156c6 8 14 8 20 0-4 14-16 14-20 0z" fill="#FFEDEC"/>
+  <path d="M264 116l52 48M316 116l-52 48" stroke="#FFDADA" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
+  <!-- Sparkles -->
+  <g fill="#EEC138">
+    <path d="M52 40l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/>
+    <path d="M356 60l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+  </g>
+</svg>

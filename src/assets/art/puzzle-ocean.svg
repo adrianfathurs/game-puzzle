@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Cheerful underwater world">
+  <rect width="800" height="800" fill="#5CB4EA"/>
+  <rect width="800" height="120" fill="#C8E6FF"/>
+  <!-- Sun rays through water -->
+  <path d="M200 0l100 0 -60 400z" fill="#FFF8F4" opacity="0.18"/>
+  <path d="M440 0l110 0 -90 460z" fill="#FFF8F4" opacity="0.14"/>
+  <!-- Bubbles -->
+  <g fill="none" stroke="#FFF8F4" stroke-width="5" opacity="0.7">
+    <circle cx="140" cy="200" r="20"/>
+    <circle cx="180" cy="120" r="12"/>
+    <circle cx="650" cy="560" r="18"/>
+    <circle cx="690" cy="480" r="10"/>
+    <circle cx="300" cy="90" r="14"/>
+  </g>
+  <!-- Sandy floor -->
+  <path d="M0 640c180-50 380-40 540 0 110 28 200 30 260 16v144H0z" fill="#F5E6D7"/>
+  <!-- Happy orange fish -->
+  <ellipse cx="270" cy="330" rx="130" ry="90" fill="#FE6A77"/>
+  <path d="M398 300l80-50-10 90 10 80-80-46z" fill="#FE6A77"/>
+  <path d="M240 244c10-30 50-30 60 0z" fill="#FE6A77"/>
+  <circle cx="240" cy="316" r="22" fill="#FFFFFF"/>
+  <circle cx="244" cy="320" r="11" fill="#221A12"/>
+  <circle cx="248" cy="316" r="4" fill="#FFFFFF"/>
+  <path d="M282 360c8 10 20 10 28 0-4 18-24 18-28 0z" fill="#221A12"/>
+  <circle cx="216" cy="352" r="10" fill="#FFDADA"/>
+  <!-- Blue tang fish -->
+  <ellipse cx="560" cy="260" rx="90" ry="64" fill="#5B8DEF"/>
+  <path d="M648 240l60-36-8 62 8 56-60-34z" fill="#5B8DEF"/>
+  <circle cx="540" cy="248" r="16" fill="#FFFFFF"/>
+  <circle cx="543" cy="251" r="8" fill="#221A12"/>
+  <path d="M560 282c6 8 16 8 22 0-4 14-18 14-22 0z" fill="#221A12"/>
+  <!-- Yellow striped fish -->
+  <ellipse cx="180" cy="560" rx="100" ry="70" fill="#EEC138"/>
+  <path d="M278 536l60-36-8 56 8 52-60-32z" fill="#EEC138"/>
+  <g stroke="#755B00" stroke-width="12" stroke-linecap="round">
+    <path d="M170 500v-32"/><path d="M220 506v-30"/><path d="M150 548h-36"/>
+  </g>
+  <circle cx="158" cy="544" r="16" fill="#FFFFFF"/>
+  <circle cx="161" cy="547" r="8" fill="#221A12"/>
+  <path d="M176 572c6 8 16 8 22 0-4 14-18 14-22 0z" fill="#221A12"/>
+  <!-- Smiling jellyfish -->
+  <path d="M640 420c0-46 80-46 80 0v24c0 20-80 20-80 0z" fill="#FFB3B5"/>
+  <g stroke="#FFB3B5" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M654 460c-6 30 6 60-4 90"/>
+    <path d="M676 462c-4 30 8 56-2 84"/>
+    <path d="M698 460c4 30-8 58 2 88"/>
+    <path d="M716 456c8 28-4 56 6 82"/>
+  </g>
+  <circle cx="668" cy="416" r="8" fill="#6C001A"/>
+  <circle cx="692" cy="416" r="8" fill="#6C001A"/>
+  <path d="M670 434c6 8 14 8 20 0-4 12-16 12-20 0z" fill="#6C001A"/>
+  <!-- Seaweed -->
+  <g stroke="#008557" stroke-width="16" stroke-linecap="round" fill="none">
+    <path d="M70 760c-16-40 16-60 0-100-12-32 12-52 4-84"/>
+    <path d="M120 760c-14-36 14-56 2-92-10-30 12-48 6-76"/>
+    <path d="M760 760c-14-36 14-56 2-92-10-30 12-48 6-76"/>
+  </g>
+  <!-- Starfish -->
+  <path d="M420 700l16 36 40 4-30 26 10 38-36-20-36 20 10-38-30-26 40-4z" fill="#FE6A77"/>
+  <circle cx="420" cy="746" r="6" fill="#8C132A"/>
+</svg>

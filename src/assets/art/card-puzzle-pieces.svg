@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Colorful smiling puzzle pieces">
+  <rect width="400" height="240" rx="24" fill="#C8E6FF"/>
+  <!-- Blue piece -->
+  <path d="M40 60h60v24a16 16 0 0 0 32 0v-24h48v48h-24a16 16 0 0 0 0 32h24v48h-140z" fill="#057CAF"/>
+  <circle cx="88" cy="120" r="7" fill="#FCFCFF"/>
+  <circle cx="108" cy="120" r="7" fill="#FCFCFF"/>
+  <path d="M88 138c6 8 14 8 20 0-4 14-16 14-20 0z" fill="#FCFCFF"/>
+  <!-- Pink piece -->
+  <path d="M200 40h60v24a16 16 0 0 0 32 0v-24h48v140h-140v-48h24a16 16 0 0 0 0-32h-24z" fill="#FE6A77"/>
+  <circle cx="252" cy="110" r="7" fill="#6C001A"/>
+  <circle cx="272" cy="110" r="7" fill="#6C001A"/>
+  <path d="M252 130c6 8 14 8 20 0-4 14-16 14-20 0z" fill="#6C001A"/>
+  <!-- Yellow piece -->
+  <path d="M96 190h56v20a14 14 0 0 0 28 0v-20h56v40h-140z" fill="#EEC138" transform="rotate(-8 190 210)"/>
+</svg>

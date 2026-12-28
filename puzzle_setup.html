@@ -1,0 +1,404 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WonderPlay Kids — Puzzle Setup</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00628C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#057CAF',
+        'on-primary-container': '#FCFCFF',
+        'primary-30': '#004C6D',
+        'primary-70': '#5CB4EA',
+        'primary-90': '#C8E6FF',
+        'primary-95': '#E5F2FF',
+        'secondary': '#AD2E3F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FE6A77',
+        'on-secondary-container': '#6C001A',
+        'secondary-30': '#8C132A',
+        'secondary-80': '#FFB3B5',
+        'secondary-90': '#FFDADA',
+        'secondary-95': '#FFEDEC',
+        'tertiary': '#006A44',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#008557',
+        'on-tertiary-container': '#F6FFF6',
+        'tertiary-30': '#005234',
+        'tertiary-70': '#2BC284',
+        'tertiary-90': '#71FCB8',
+        'tertiary-95': '#BFFFD9',
+        'sunny': '#755B00',
+        'on-sunny': '#FFFFFF',
+        'sunny-container': '#FFE08E',
+        'on-sunny-container': '#241A00',
+        'sunny-60': '#B18C00',
+        'sunny-80': '#EEC138',
+        'sunny-95': '#FFEFCE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FFF8F4',
+        'on-background': '#221A12',
+        'surface': '#FFF8F4',
+        'surface-dim': '#E7D7C9',
+        'surface-bright': '#FFF8F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FFF1E5',
+        'surface-container': '#FBEBDD',
+        'surface-container-high': '#F5E6D7',
+        'surface-container-highest': '#EFE0D2',
+        'on-surface': '#221A12',
+        'surface-variant': '#DBE3EC',
+        'on-surface-variant': '#3F484F',
+        'outline': '#6F7880',
+        'outline-variant': '#BFC7D0',
+        'inverse-surface': '#382F25',
+        'inverse-on-surface': '#FEEEE0',
+        'inverse-primary': '#87CEFF',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '40px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fredoka"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Fredoka"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-lg': ['20px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '800' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'button-press': '120ms',
+        'card-bounce': '300ms',
+        'star-twinkle': '1600ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'button-press': '0ms',
+        'card-bounce': '0ms',
+        'star-twinkle': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'button-press': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'card-bounce': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'star-twinkle': 'ease-in-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes pulseStar {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.18); opacity: 1; }
+    }
+    .animate-star { animation: pulseStar 1.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-star { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-[1024px] flex flex-col gap-gutter-lg px-page-margin py-gutter-lg max-w-6xl mx-auto" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Header -->
+    <header class="flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../main-hub/MainHub.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Home" class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-surface-container-lowest text-primary border-4 border-primary-70 border-b-8 hover:bg-primary-95 active:translate-y-1 active:border-b-4 transition-transform duration-button-press cursor-pointer">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">arrow_back</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary" data-design-text-token="headline-lg">
+            Pick Your Puzzle!
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Choose a picture, grid size, and timer
+          </p>
+        </div>
+      </div>
+
+      <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-sunny-container text-on-sunny-container border-4 border-sunny-80 border-b-8">
+        <span class="material-symbols-outlined text-sunny text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">extension</span>
+        <span class="font-headline text-title-md" data-design-text-token="title-md">Picture Puzzle</span>
+      </span>
+    </header>
+
+    <!-- Main Setup Grid -->
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left Column: Gallery, Difficulty, Timer -->
+      <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+        <!-- 1. Image Gallery Selector -->
+        <section class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-title-lg text-on-surface flex items-center gap-gutter-sm" data-design-text-token="title-lg">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">photo_library</span>
+            <span>1. Choose a Picture</span>
+          </h2>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+            <button type="button" data-theme="animals" data-title="Jungle Animals" data-img="../../images/theme_animals.jpg" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="theme-card bg-primary-95 rounded-lg border-4 border-primary border-b-8 p-gutter-sm flex flex-col items-center gap-gutter-xs cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9tO-8C0EYFH_HnLamXfNrjcTwurm91M6EdhSYSM4oEnN2T3i1hi6lLhT-UHLqKuL9YAeln_vPBGWbX39kfB7MfPLMLMDRAIbWG8CZaL_oFvjPrXHDzZE24EOB1i-aJ6p7uw37cPf_TH-rUPn2nYStbQTgvrZpZGb89ZaYXrULlhb2CKH4hn1lWBvFpwDOFnZu4FhMZOY4_wz6IyLzCLHfqrzjy-DUz4caCrUsK_1UJ2tqJKr8IHlk" alt="Jungle Animals" class="w-full h-24 rounded-md object-cover">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Animals</span>
+            </button>
+
+            <button type="button" data-theme="space" data-title="Space Rocket" data-img="../../images/theme_space.jpg" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="theme-card bg-surface-container-lowest rounded-lg border-4 border-outline-variant border-b-8 p-gutter-sm flex flex-col items-center gap-gutter-xs hover:border-primary-70 cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhssv9Rfq0q7lPsPKlC01-YhWMugZlcWPjErztP8ExU4R8EOvGPY02J8LwmaKyekxBsI7vwsl4RMB2CgxweUb47fQmSv2ded1bFT5fiBRMI9l82DTAokPHZPW9lAx-Ycr5-R3Vp5Huv3NlHqT-lXPEjsYAVgO1_MDpyp4yg07sWs5Yda_yAH58xUlrkWpG1UxoernP4wRE0WTK-0aI3IzQX2qIysIoXl5Rv8gapkeeLLK5sXrx" alt="Space Rocket" class="w-full h-24 rounded-md object-cover">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Space</span>
+            </button>
+
+            <button type="button" data-theme="dinosaurs" data-title="Happy Dinosaurs" data-img="../../images/theme_dinosaurs.jpg" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="theme-card bg-surface-container-lowest rounded-lg border-4 border-outline-variant border-b-8 p-gutter-sm flex flex-col items-center gap-gutter-xs hover:border-primary-70 cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrByO8tru8QLPmqYnt-dW3uzdPlCVBkxVw_vVItzLcSuiNNCCmSiRsfiH-phoeP3SrBz5jKaxSeYDda9YH4gbBRnYHuVQV2D9zsWQBKO7_oB_EI4dNEsuheK0PNPyh0SynAGcH5qFzJ3HuJuYkShbmHWk_yvB9dtuwFjEoFjiI7WptM0qCG9_O4dj3eV11xGbcLR2dnhROMuA_feQ3KyIGlA54bSO5iaZsYukeXquHYsfJ4IuXkHCFybgQ" alt="Happy Dinosaurs" class="w-full h-24 rounded-md object-cover">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Dinosaurs</span>
+            </button>
+
+            <button type="button" data-theme="underwater" data-title="Underwater World" data-img="../../images/theme_underwater.jpg" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="theme-card bg-surface-container-lowest rounded-lg border-4 border-outline-variant border-b-8 p-gutter-sm flex flex-col items-center gap-gutter-xs hover:border-primary-70 cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_Dpe_sNK_tRK0_nAQU3RROP4Tz-U2xW59XsqkDlsiKKFyCPSBQwMabBl78rfwycbRKxqPsWn6d0Uq8Cx9msOvKf9GipXaQ7RNaIVYb1Vxijx7rrpy7YW6tXcFo01_rpuLaG6O6WKRLbWcvGtfMCh4D6sGKZ_Q65Y0ze9TIsKdV83XCt3SaVP2VuuKxjEE0_wSomPMKwv0yQXUt_yTb6DyE7qh1tz8CoYJbKczbdxBNUSnnqbAwL8riYI" alt="Underwater World" class="w-full h-24 rounded-md object-cover">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Ocean</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 2. Difficulty Grid Selector -->
+        <section class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-title-lg text-on-surface flex items-center gap-gutter-sm" data-design-text-token="title-lg">
+            <span class="material-symbols-outlined text-tertiary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">grid_view</span>
+            <span>2. Pick Grid Size</span>
+          </h2>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+            <!-- Easy 3x3 -->
+            <button type="button" data-grid="3" data-label="Easy (3×3)" class="diff-btn bg-surface-container-lowest rounded-lg border-4 border-outline-variant border-b-8 p-gutter-md flex flex-col items-center gap-gutter-sm hover:border-tertiary-70 cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <div class="w-12 h-12 grid grid-cols-3 gap-gutter-xs p-gutter-xs rounded-sm bg-tertiary-95 border-2 border-tertiary-70" aria-hidden="true">
+                <span class="bg-tertiary-70 rounded-sm"></span><span class="bg-tertiary-70 rounded-sm"></span><span class="bg-tertiary-70 rounded-sm"></span>
+                <span class="bg-tertiary-70 rounded-sm"></span><span class="bg-tertiary-70 rounded-sm"></span><span class="bg-tertiary-70 rounded-sm"></span>
+                <span class="bg-tertiary-70 rounded-sm"></span><span class="bg-tertiary-70 rounded-sm"></span><span class="bg-tertiary-70 rounded-sm"></span>
+              </div>
+              <div class="text-center">
+                <span class="block font-headline text-title-md text-on-surface" data-design-text-token="title-md">Easy</span>
+                <span class="block font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">3×3</span>
+              </div>
+            </button>
+
+            <!-- Medium 4x4 (Default) -->
+            <button type="button" data-grid="4" data-label="Medium (4×4)" class="diff-btn bg-tertiary-95 rounded-lg border-4 border-tertiary border-b-8 p-gutter-md flex flex-col items-center gap-gutter-sm cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <div class="w-12 h-12 grid grid-cols-4 gap-0.5 p-1 rounded-sm bg-surface-container-lowest border-2 border-tertiary" aria-hidden="true">
+                <span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span>
+                <span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span>
+                <span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span>
+                <span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span><span class="bg-tertiary rounded-sm"></span>
+              </div>
+              <div class="text-center">
+                <span class="block font-headline text-title-md text-on-surface" data-design-text-token="title-md">Medium</span>
+                <span class="block font-body text-label-md text-tertiary" data-design-text-token="label-md">4×4</span>
+              </div>
+            </button>
+
+            <!-- Hard 5x5 -->
+            <button type="button" data-grid="5" data-label="Hard (5×5)" class="diff-btn bg-surface-container-lowest rounded-lg border-4 border-outline-variant border-b-8 p-gutter-md flex flex-col items-center gap-gutter-sm hover:border-sunny-80 cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <div class="w-12 h-12 grid grid-cols-5 gap-0.5 p-1 rounded-sm bg-sunny-95 border-2 border-sunny-80" aria-hidden="true">
+                <span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span>
+                <span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span>
+                <span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span>
+                <span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span>
+                <span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span><span class="bg-sunny-60"></span>
+              </div>
+              <div class="text-center">
+                <span class="block font-headline text-title-md text-on-surface" data-design-text-token="title-md">Hard</span>
+                <span class="block font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">5×5</span>
+              </div>
+            </button>
+
+            <!-- Super Hard 7x7 -->
+            <button type="button" data-grid="7" data-label="Super Hard (7×7)" class="diff-btn bg-surface-container-lowest rounded-lg border-4 border-outline-variant border-b-8 p-gutter-md flex flex-col items-center gap-gutter-sm hover:border-secondary-80 cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <div class="w-12 h-12 flex items-center justify-center rounded-sm bg-secondary-95 border-2 border-secondary-80" aria-hidden="true">
+                <span class="material-symbols-outlined text-secondary text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">apps</span>
+              </div>
+              <div class="text-center">
+                <span class="block font-headline text-title-md text-on-surface" data-design-text-token="title-md">Super Hard</span>
+                <span class="block font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">7×7</span>
+              </div>
+            </button>
+          </div>
+        </section>
+
+        <!-- 3. Countdown Timer Selector Pills -->
+        <section class="flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-title-lg text-on-surface flex items-center gap-gutter-sm" data-design-text-token="title-lg">
+            <span class="material-symbols-outlined text-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">timer</span>
+            <span>3. Choose Timer</span>
+          </h2>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+            <button type="button" data-time="1 Min" class="timer-pill px-gutter-md py-gutter-md rounded-full bg-surface-container-lowest text-on-surface border-4 border-outline-variant border-b-8 font-headline text-title-md cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <span data-design-text-token="title-md">1 Min</span>
+            </button>
+            <button type="button" data-time="3 Min" class="timer-pill px-gutter-md py-gutter-md rounded-full bg-surface-container-lowest text-on-surface border-4 border-outline-variant border-b-8 font-headline text-title-md cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <span data-design-text-token="title-md">3 Min</span>
+            </button>
+            <button type="button" data-time="5 Min" class="timer-pill px-gutter-md py-gutter-md rounded-full bg-sunny-container text-on-sunny-container border-4 border-sunny-60 border-b-8 font-headline text-title-md cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <span data-design-text-token="title-md">5 Min</span>
+            </button>
+            <button type="button" data-time="10 Min" class="timer-pill px-gutter-md py-gutter-md rounded-full bg-surface-container-lowest text-on-surface border-4 border-outline-variant border-b-8 font-headline text-title-md cursor-pointer active:translate-y-1 transition-transform duration-button-press">
+              <span data-design-text-token="title-md">10 Min</span>
+            </button>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right Column: Large Live Preview Card + Start Puzzle! -->
+      <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-2xl border-4 border-surface-dim border-b-8 p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-label text-label-md text-primary uppercase" data-design-text-token="label-md">Live Preview</span>
+              <h3 id="preview-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Jungle Animals</h3>
+            </div>
+            <span id="preview-badge" class="px-gutter-md py-gutter-xs rounded-full bg-tertiary-95 text-tertiary border-2 border-tertiary-70 font-headline text-label-md" data-design-text-token="label-md">
+              Medium (4×4)
+            </span>
+          </header>
+
+          <div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden border-4 border-surface-container-high bg-surface-container">
+            <img id="preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrA9tO-8C0EYFH_HnLamXfNrjcTwurm91M6EdhSYSM4oEnN2T3i1hi6lLhT-UHLqKuL9YAeln_vPBGWbX39kfB7MfPLMLMDRAIbWG8CZaL_oFvjPrXHDzZE24EOB1i-aJ6p7uw37cPf_TH-rUPn2nYStbQTgvrZpZGb89ZaYXrULlhb2CKH4hn1lWBvFpwDOFnZu4FhMZOY4_wz6IyLzCLHfqrzjy-DUz4caCrUsK_1UJ2tqJKr8IHlk" alt="Selected puzzle preview" class="w-full h-full object-cover">
+            <div id="preview-grid-overlay" class="absolute inset-0 grid grid-cols-4 grid-rows-4 pointer-events-none">
+              <!-- Populated by JS to show grid lines -->
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-lg bg-surface-container-low">
+            <span class="flex items-center gap-gutter-xs font-body text-body-md text-on-surface" data-design-text-token="body-md">
+              <span class="material-symbols-outlined text-sunny-60" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">timer</span>
+              <span>Timer:</span>
+              <strong id="preview-time" class="font-headline text-title-md">5 Min</strong>
+            </span>
+            <span class="flex items-center gap-gutter-xs font-body text-body-md text-on-surface" data-design-text-token="body-md">
+              <span class="material-symbols-outlined text-sunny-60 animate-star" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span>+10 pts / move</span>
+            </span>
+          </div>
+        </article>
+
+        <!-- Big Glowing Start Puzzle! Button -->
+        <a href="../puzzle-gameplay/PuzzleGameplay.html" data-component-id="button-sunny" data-component-type="button" data-component-variant="sunny" class="w-full inline-flex items-center justify-center gap-gutter-md px-gutter-xl py-gutter-lg rounded-xl bg-sunny-container text-on-sunny-container border-4 border-sunny-60 border-b-8 ring-4 ring-sunny-80 hover:bg-sunny-80 active:translate-y-1 active:border-b-4 transition-transform duration-button-press ease-button-press focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary cursor-pointer">
+          <span class="material-symbols-outlined text-headline-lg text-sunny animate-star" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+          <span class="font-headline text-headline-md" data-design-text-token="headline-md">Start Puzzle!</span>
+          <span class="material-symbols-outlined text-headline-lg text-sunny" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_circle</span>
+        </a>
+      </aside>
+
+    </main>
+  </div>
+
+  <script>
+    const themeCards = document.querySelectorAll('.theme-card');
+    const diffBtns = document.querySelectorAll('.diff-btn');
+    const timerPills = document.querySelectorAll('.timer-pill');
+    const previewImg = document.getElementById('preview-img');
+    const previewTitle = document.getElementById('preview-title');
+    const previewBadge = document.getElementById('preview-badge');
+    const previewTime = document.getElementById('preview-time');
+    const gridOverlay = document.getElementById('preview-grid-overlay');
+
+    function renderGridOverlay(size) {
+      gridOverlay.innerHTML = '';
+      gridOverlay.className = `absolute inset-0 grid grid-cols-${size} grid-rows-${size} pointer-events-none`;
+      for (let i = 0; i < size * size; i++) {
+        const cell = document.createElement('div');
+        cell.className = 'border border-surface-container-lowest/70';
+        gridOverlay.appendChild(cell);
+      }
+    }
+    renderGridOverlay(4);
+
+    themeCards.forEach(card => {
+      card.addEventListener('click', () => {
+        themeCards.forEach(c => {
+          c.classList.remove('bg-primary-95', 'border-primary');
+          c.classList.add('bg-surface-container-lowest', 'border-outline-variant');
+        });
+        card.classList.remove('bg-surface-container-lowest', 'border-outline-variant');
+        card.classList.add('bg-primary-95', 'border-primary');
+        previewImg.src = card.dataset.img;
+        previewTitle.textContent = card.dataset.title;
+      });
+    });
+
+    diffBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        diffBtns.forEach(b => {
+          b.classList.remove('bg-tertiary-95', 'border-tertiary');
+          b.classList.add('bg-surface-container-lowest', 'border-outline-variant');
+        });
+        btn.classList.remove('bg-surface-container-lowest', 'border-outline-variant');
+        btn.classList.add('bg-tertiary-95', 'border-tertiary');
+        previewBadge.textContent = btn.dataset.label;
+        renderGridOverlay(Number(btn.dataset.grid));
+      });
+    });
+
+    timerPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        timerPills.forEach(p => {
+          p.classList.remove('bg-sunny-container', 'text-on-sunny-container', 'border-sunny-60');
+          p.classList.add('bg-surface-container-lowest', 'text-on-surface', 'border-outline-variant');
+        });
+        pill.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'border-outline-variant');
+        pill.classList.add('bg-sunny-container', 'text-on-sunny-container', 'border-sunny-60');
+        previewTime.textContent = pill.dataset.time;
+      });
+    });
+  </script>
+
+
+</body></html>

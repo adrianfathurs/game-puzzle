@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Ollie the friendly owl">
+  <!-- Ollie: an original WonderPlay mascot -->
+  <ellipse cx="100" cy="180" rx="52" ry="10" fill="#E7D7C9"/>
+  <path d="M100 15c-40 0-68 28-68 72 0 48 30 78 68 78s68-30 68-78c0-44-28-72-68-72z" fill="#8B5E3C"/>
+  <path d="M100 15c-40 0-68 28-68 72 0 20 5 37 14 50-8-46 12-96 54-110 0-8 0-12 0-12z" fill="#A8764F"/>
+  <!-- Ear tufts -->
+  <path d="M42 52l8-34 30 18z" fill="#8B5E3C"/>
+  <path d="M158 52l-8-34-30 18z" fill="#8B5E3C"/>
+  <!-- Belly patch -->
+  <ellipse cx="100" cy="128" rx="44" ry="36" fill="#F5E6D7"/>
+  <circle cx="86" cy="122" r="7" fill="#E7D7C9"/>
+  <circle cx="114" cy="122" r="7" fill="#E7D7C9"/>
+  <circle cx="100" cy="140" r="7" fill="#E7D7C9"/>
+  <!-- Eyes -->
+  <circle cx="72" cy="82" r="26" fill="#FFF8F4"/>
+  <circle cx="128" cy="82" r="26" fill="#FFF8F4"/>
+  <circle cx="76" cy="86" r="12" fill="#221A12"/>
+  <circle cx="124" cy="86" r="12" fill="#221A12"/>
+  <circle cx="80" cy="82" r="4" fill="#FFFFFF"/>
+  <circle cx="128" cy="82" r="4" fill="#FFFFFF"/>
+  <!-- Beak -->
+  <path d="M100 96l-12 14h24z" fill="#EEC138"/>
+  <!-- Cheeks -->
+  <circle cx="58" cy="106" r="9" fill="#FFB3B5" opacity="0.7"/>
+  <circle cx="142" cy="106" r="9" fill="#FFB3B5" opacity="0.7"/>
+  <!-- Wings -->
+  <path d="M36 96c-10 20-8 44 6 54 4-18 4-38-6-54z" fill="#6F4A2E"/>
+  <path d="M164 96c10 20 8 44-6 54-4-18-4-38 6-54z" fill="#6F4A2E"/>
+  <!-- Feet -->
+  <path d="M84 162c0 8-4 12-10 14h20zM116 162c0 8 4 12 10 14h-20z" fill="#EEC138"/>
+</svg>

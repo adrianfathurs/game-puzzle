@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Happy jungle animals">
+  <rect width="800" height="800" fill="#BEE9FF"/>
+  <circle cx="670" cy="110" r="70" fill="#FFE08E"/>
+  <circle cx="150" cy="130" r="46" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="210" cy="130" r="46" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="105" y="130" width="150" height="46" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="560" cy="220" r="36" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="610" cy="220" r="36" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="524" y="220" width="122" height="36" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Rolling hills -->
+  <ellipse cx="160" cy="680" rx="420" ry="240" fill="#8FD46F"/>
+  <ellipse cx="700" cy="720" rx="380" ry="220" fill="#71FCB8"/>
+  <rect y="620" width="800" height="180" fill="#8FD46F"/>
+  <!-- Big friendly elephant -->
+  <ellipse cx="300" cy="480" rx="180" ry="150" fill="#9BB7D4"/>
+  <circle cx="300" cy="300" r="120" fill="#9BB7D4"/>
+  <path d="M212 236c-26-24-64-16-70 18-6 34 22 48 44 42z" fill="#9BB7D4"/>
+  <path d="M388 236c26-24 64-16 70 18 6 34-22 48-44 42z" fill="#9BB7D4"/>
+  <path d="M230 340c-30 60-24 130 20 160 30-40 34-104 12-160z" fill="#8AA6C4"/>
+  <!-- Elephant face -->
+  <circle cx="266" cy="286" r="22" fill="#FFFFFF"/>
+  <circle cx="334" cy="286" r="22" fill="#FFFFFF"/>
+  <circle cx="270" cy="290" r="11" fill="#221A12"/>
+  <circle cx="330" cy="290" r="11" fill="#221A12"/>
+  <circle cx="274" cy="286" r="4" fill="#FFFFFF"/>
+  <circle cx="334" cy="286" r="4" fill="#FFFFFF"/>
+  <path d="M282 330c10 18 26 18 36 0-4 26-32 26-36 0z" fill="#221A12"/>
+  <circle cx="242" cy="322" r="12" fill="#FFB3B5" opacity="0.8"/>
+  <circle cx="358" cy="322" r="12" fill="#FFB3B5" opacity="0.8"/>
+  <path d="M300 356c-16 60-8 130 18 160 12-50 8-114-4-160z" fill="#8AA6C4"/>
+  <!-- Little lion friend -->
+  <circle cx="600" cy="470" r="110" fill="#EEC138"/>
+  <path d="M506 400a130 130 0 0 1 188 0 130 130 0 0 1-188 0z" fill="#B18C00"/>
+  <circle cx="548" cy="436" r="34" fill="#B18C00"/>
+  <circle cx="652" cy="436" r="34" fill="#B18C00"/>
+  <circle cx="568" cy="456" r="20" fill="#FFF8F4"/>
+  <circle cx="632" cy="456" r="20" fill="#FFF8F4"/>
+  <circle cx="571" cy="459" r="10" fill="#221A12"/>
+  <circle cx="629" cy="459" r="10" fill="#221A12"/>
+  <path d="M588 496c8 12 16 12 24 0-2 16-22 16-24 0z" fill="#221A12"/>
+  <circle cx="552" cy="490" r="10" fill="#FFB3B5" opacity="0.8"/>
+  <circle cx="648" cy="490" r="10" fill="#FFB3B5" opacity="0.8"/>
+  <!-- Flowers -->
+  <g fill="#FE6A77">
+    <circle cx="120" cy="640" r="18"/><circle cx="96" cy="660" r="18"/><circle cx="144" cy="660" r="18"/><circle cx="120" cy="680" r="18"/>
+  </g>
+  <circle cx="120" cy="660" r="12" fill="#FFE08E"/>
+  <g fill="#C8A2E8">
+    <circle cx="700" cy="600" r="16"/><circle cx="680" cy="616" r="16"/><circle cx="720" cy="616" r="16"/><circle cx="700" cy="632" r="16"/>
+  </g>
+  <circle cx="700" cy="616" r="10" fill="#FFE08E"/>
+  <!-- Little bird -->
+  <circle cx="470" cy="180" r="34" fill="#2BC284"/>
+  <path d="M496 168c14-22 40-18 42 2 2 18-20 28-36 20z" fill="#2BC284"/>
+  <circle cx="480" cy="172" r="7" fill="#221A12"/>
+  <path d="M462 184l14 6-14 6z" fill="#EEC138"/>
+</svg>

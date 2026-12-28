@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface antialiased font-body;
+  }
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+  }
+}
+
+/* Bouncy star twinkle used on badges and reward icons */
+@keyframes pulse-star {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 1;
+  }
+}
+.animate-star {
+  animation: pulse-star 1.8s ease-in-out infinite;
+}
+
+/* Pop for correctly snapped tiles / correct quiz answers */
+@keyframes snap-pop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.animate-snap {
+  animation: snap-pop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Gentle confetti flutter on the celebration screen */
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(540deg);
+    opacity: 0;
+  }
+}
+.animate-confetti {
+  animation: confetti-fall linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-star,
+  .animate-snap,
+  .animate-confetti {
+    animation: none;
+  }
+}
